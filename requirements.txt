@@ -1,0 +1,29 @@
+# Vertex AI Model Garden Agent Integration
+# Core dependencies for building AI agents with Vertex AI Model Garden endpoints
+
+# Google Cloud and Vertex AI
+google-cloud-aiplatform[agent_engines,langchain]>=1.84.0
+google-auth>=2.0.0
+google-cloud-logging>=3.11.4
+
+# Agent Development Kit (ADK)
+google-adk>=1.13.0
+
+# LLM Integration
+litellm>=1.66.2
+openai>=1.0.0
+langchain-openai>=0.1.0
+langchain-core>=0.2.0
+langchain-google-community>=1.0.0
+
+# Data handling and utilities
+pydantic>=2.10.6
+cloudpickle>=3.0.0
+requests>=2.28.0
+
+# Telemetry and monitoring
+opentelemetry-exporter-gcp-trace>=1.9.0
+
+# Optional: For notebook examples
+jupyter>=1.0.0
+ipykernel>=6.0.0
